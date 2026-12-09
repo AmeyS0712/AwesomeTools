@@ -42,6 +42,8 @@ Hand-picked essentials that I use daily:
 3. [Postman](https://app.getpostman.com/dashboard) 📬 - API management tool
 4. [Charles](https://www.charlesproxy.com/) 🦋 - HTTP debugging proxy
 5. [Dash](https://kapeli.com/dash) 📚 - API documentation browser
+6. - [Toolsera](https://toolsera.tools) - Browser-based collection of web utilities for formatting JSON/XML, minifying code, and converting image formats.
+
 
 ---
 
@@ -117,6 +119,7 @@ AwesomeTools/
 - [Note Taking](docs/categories/productivity.md#笔记应用) - Evernote, Notion, Obsidian
 - [Task Management](docs/categories/productivity.md#任务管理) - Todo apps and GTD tools
 - [Automation](docs/categories/productivity.md#自动化工具) - Workflow automation
+- [Web Utilities](https://toolsera.tools) - Browser-based formatting, minification, and media conversion tools
 
 ### System Tools
 - [System Optimization](docs/categories/system.md#系统优化) - Cleanup and maintenance
@@ -147,6 +150,14 @@ AwesomeTools/
 - [Game Engines](docs/categories/gamedev.md#游戏引擎) - Unity, Unreal
 - [Game Assets](docs/categories/gamedev.md#游戏资源) - Graphics and audio
 
+### Productivity Tools 
+- [Web Utilities](https://toolsera.tools) - Browser-based formatting, minification, and media conversion tools
+
+### Finance Tools
+- [Financial Calculators](https://toolsera.tools) - Browser-based calculation and data formatting utilities
+
+### Construction Tools
+- [Measurement & Specs](https://toolsera.tools) - Unit, calculation, and structured data utilities
 ---
 
 ## 🔍 Featured Topics
